@@ -1,6 +1,6 @@
 ## June 30
 Current Progress:
-Sequential node admission is done, and the issue "head also needs to have a piggyback address" is solved.
+**After reducing MAC clock frequency from 100MHz to 80MHz**, sequential node admission is done, and the issue "head also needs to have a piggyback address" is solved.
 However, it's not 100% clear that the transmission sequence is correct.
 
 Todos:
