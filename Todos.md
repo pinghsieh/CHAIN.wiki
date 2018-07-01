@@ -1,4 +1,4 @@
-## June 30
+## June 30, 2018
 Current Progress:
 **After reducing MAC clock frequency from 100MHz to 80MHz**, sequential node admission is done, and the issue "head also needs to have a piggyback address" is solved.
 However, it's not 100% clear that the transmission sequence is correct.
@@ -20,7 +20,7 @@ Dropping means (i) clear piggyback address and (ii) clear Chain order table
 
 
 
-## June 13
+## June 13, 2018
 Current progress:
 Sequential node admission is done, except the head also needs to have a piggyback address
 
