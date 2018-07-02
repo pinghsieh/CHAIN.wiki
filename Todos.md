@@ -8,6 +8,11 @@ Todos:
 1. Check the FPGA register "ACks received" and "count piggyback"
 
 2. Implement "received packet address tracking" on AP
+2.1 prepend timestamp to RX SDU (in compilation)
+
+2.2 need to make changes to "802.11 Receive RX ICP for QChain"
+- read timestamp
+- read source address
 
 3. Let the node join when queue length is > Queue threshold  
 
