@@ -10,10 +10,14 @@ Todos:
 2. Implement "received packet address tracking" on AP
 
 2.1 prepend timestamp to RX SDU (in compilation)
-
+- Done!
 2.2 need to make changes to "802.11 Receive RX ICP for QChain"
-- read timestamp
-- read source address
+- read timestamp (Done!)
+- read source address (Done!)
+
+->>>> Find an issue that piggybacked transmission sometimes may not be triggered
+
+->>>> Two possible root causes: (1) ACK is not successfully overheard (2) ACK is overheard, but piggybacking function is not triggered
 
 3. Let the node join when queue length is > Queue threshold  
 
