@@ -17,9 +17,9 @@ Todos:
 
 **->>>> Find an issue that piggybacked transmission sometimes may not be triggered**
 
-**->>>> Two possible root causes: **
+**->>>> Two possible root causes:**
 
-**(1) ACK is not successfully overheard **
+**(1) ACK is not successfully overheard**
 
 **->>>> Based on the register "count piggyback", all the ACKs are successfully overheard.**
 
