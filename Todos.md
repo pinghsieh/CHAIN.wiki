@@ -25,6 +25,8 @@ Todos:
 
 **(2) ACK is overheard, but piggybacking function is not triggered**
 
+**->>>> Guess: Empty FPGA FIFO? Or logic error?**
+
 3. Let the node join when queue length is > Queue threshold  
 
 4. Node departure  
