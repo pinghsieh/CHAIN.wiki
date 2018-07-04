@@ -15,9 +15,9 @@ Todos:
 - read timestamp (Done!)
 - read source address (Done!)
 
-->>>> Find an issue that piggybacked transmission sometimes may not be triggered
+**->>>> Find an issue that piggybacked transmission sometimes may not be triggered**
 
-->>>> Two possible root causes: (1) ACK is not successfully overheard (2) ACK is overheard, but piggybacking function is not triggered
+**->>>> Two possible root causes: (1) ACK is not successfully overheard (2) ACK is overheard, but piggybacking function is not triggered**
 
 3. Let the node join when queue length is > Queue threshold  
 
