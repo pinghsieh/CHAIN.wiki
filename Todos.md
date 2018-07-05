@@ -25,9 +25,7 @@ Todos:
 
 **(2) ACK is overheard, but piggybacking function is not triggered**
 
-**->>>> Guess: (i)Empty FPGA FIFO? (note: tried increasing size of H2T TX Data FIFO, but still not resolved)**
-
-             **(ii)Logic error?**
+**->>>> Guess: (i) Empty FPGA FIFO? (note: tried increasing size of H2T TX Data FIFO, but still not resolved) (ii) Logic error in piggybacking function?**
 
 3. Let the node join when queue length is > Queue threshold  
 
