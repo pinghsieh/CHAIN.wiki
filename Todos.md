@@ -27,7 +27,8 @@ Todos:
 
 **->>>> Guess: (i) Empty FPGA FIFO? (note: tried increasing size of H2T TX Data FIFO, but still not resolved) (ii) Logic error in piggybacking function?**
 
-3. Let the node join when queue length is > Queue threshold  
+3. Let the node join when queue length is >= Queue threshold  
+- Finish and verify queue-threshold-based permission to contend (Done!)
 
 4. Node departure  
 
