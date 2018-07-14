@@ -1,4 +1,4 @@
-## June 30, 2018
+## June 30 - July 13, 2018
 Current Progress:
 **After reducing MAC clock frequency from 100MHz to 80MHz**, sequential node admission is done, and the issue "head also needs to have a piggyback address" is solved.
 However, it's not 100% clear that the transmission sequence is correct.
@@ -25,7 +25,12 @@ Todos:
 
 **(2) ACK is overheard, but piggybacking function is not triggered**
 
-**->>>> Guess: (i) Empty FPGA FIFO? (note: tried increasing size of H2T TX Data FIFO, but still not resolved) (ii) Logic error in piggybacking function?**
+**->>>> Guess: (i) Empty FPGA FIFO? (note: tried increasing size of H2T TX Data FIFO, but still not resolved)** 
+
+**(ii) Logic error in piggybacking function?**
+
+**->>>> Modify the logic in "802.11 Request Scheduler", and let's see what will happen tomorrow**
+
 
 3. Let the node join when queue length is >= Queue threshold  
 - Finish and verify queue-threshold-based permission to contend (Done!)
