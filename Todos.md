@@ -29,7 +29,9 @@ Todos:
 
 **(ii) Logic error in piggybacking function?**
 
-**->>>> Modify the logic in "802.11 Request Scheduler", and let's see what will happen tomorrow**
+**->>>> Modify the logic in "802.11 Request Scheduler": root cause is the signal "DIFS after ACK done"**
+
+**->>>> In "Reset to next Chain.gcdl, somehow the missing piggyback issue is resolved by sensing CCA idle for 32us instead of DIFS (34us)"->>>> But WHY???**
 
 
 3. Let the node join when queue length is >= Queue threshold  
