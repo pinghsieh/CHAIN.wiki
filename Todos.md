@@ -34,7 +34,7 @@ Todos:
 **->>>> In "Reset to next Chain.gcdl, somehow the missing piggyback issue is resolved by sensing CCA idle for 32us instead of DIFS (34us)"->>>> But WHY???**
 
 
-**->>>> Find an issue that the 3rd node have the wrong piggyback address**
+> **->>>> Find an issue that the 3rd node have the wrong piggyback address**
 
 3. Let the node join when queue length is >= Queue threshold  
 - Finish and verify queue-threshold-based permission to contend (Done!)
